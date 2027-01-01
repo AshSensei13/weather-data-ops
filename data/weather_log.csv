@@ -490,3 +490,4 @@ timestamp,city,temperature,description
 2027-01-01T01:16:32.213Z,Oslo,0.86,snow
 2027-01-01T09:28:54.549Z,Oslo,0.86,light snow
 2027-01-01T17:58:52.027Z,Oslo,1.08,light snow
+2027-01-01T23:28:12.414Z,Oslo,-0.35,overcast clouds
